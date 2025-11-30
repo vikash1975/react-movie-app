@@ -1,0 +1,45 @@
+.app {
+  width: 700px;
+  margin: auto;
+  text-align: center;
+  padding-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.genre-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.genre-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background-color: #2d87f0;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.genre-btn:hover {
+  transform: scale(1.05);
+  background-color: #1a5fcc;
+}
+
+.movie-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.movie-table th,
+.movie-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.movie-table th {
+  background-color: #f2f2f2;
+}
